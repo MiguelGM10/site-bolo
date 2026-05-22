@@ -1,0 +1,14 @@
+.Receita{
+    text-align: center;
+}
+
+.Imagem {
+     display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 25%;
+}
+
+body{
+    background: linear-gradient(to bottom, blue, yellow, red, purple, green, pink);
+}
